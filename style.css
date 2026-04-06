@@ -1,0 +1,181 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0b1736;
+color:white;
+}
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+background:linear-gradient(135deg,#071a3a,#0d2a57,#071a3a);
+}
+
+.hero h1{
+font-size:70px;
+font-weight:bold;
+
+background:linear-gradient(90deg,#4fd1ff,#7a8cff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:600px;
+font-size:18px;
+color:#cbd5f5;
+margin-bottom:40px;
+line-height:1.6;
+}
+
+.hero-btn{
+padding:14px 35px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+
+background:linear-gradient(90deg,#4fd1ff,#6b7cff);
+
+transition:0.3s;
+}
+
+.hero-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.intro{
+text-align:center;
+padding:80px 20px;
+}
+
+.intro h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.intro p{
+color:#cbd5f5;
+}
+
+.task-list{
+max-width:600px;
+margin:0 0 120px 20px;
+}
+.task-list ol{
+padding-left:20px;
+}
+
+.task-list li{
+margin-bottom:15px;
+font-size:18px;
+padding:10px 15px;
+background:rgba(255,255,255,0.05);
+border-radius:8px;
+transition:0.3s;
+}
+
+.task-list li:hover{
+background:rgba(255,255,255,0.1);
+transform:translateX(5px);
+}
+
+/* header{
+text-align:center;
+padding:40px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+margin-bottom:30px;
+} */
+
+.container{
+width:90%;
+max-width:1200px;
+margin:120px auto;
+}
+
+.container h2{
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+font-size:16px;
+color:#333;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+@media(max-width:1000px){
+
+.grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+}
+
+.closing{
+text-align:center;
+padding:100px 20px;
+background:#071a3a;
+}
+
+.closing h2{
+font-size:35px;
+margin-bottom:20px;
+}
+
+.closing p{
+max-width:600px;
+margin:auto;
+color:#cbd5f5;
+line-height:1.6;
+}
